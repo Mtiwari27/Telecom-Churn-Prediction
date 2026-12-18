@@ -6,7 +6,7 @@ An end-to-end Machine Learning project that predicts customer churn in the telec
 
 Customer churn refers to the situation in which customers discontinue their services and switch to another service provider. It is a significant challenge for telecommunications companies, as retaining existing customers is often more cost-effective than acquiring new ones.
 
-This project uses historical customer data to develop machine learning models that identify customers who are likely to churn. Four classification algorithms are implemented and evaluated, and the best-performing model is selected for deployment in a Streamlit application.
+This project uses Orange Telecom Customer Churn Dataset to develop machine learning models that identify customers who are likely to churn. Four classification algorithms are implemented and evaluated, and the best-performing model is selected for deployment in a Streamlit application.
 
 ## Objectives
 
@@ -97,8 +97,6 @@ The best-performing model is selected based on its validation F1-score. The sele
 The Streamlit application automatically loads this selected model for making predictions.
 
 **Currently, XGBoost is the selected deployment model**, having achieved the highest F1-score during the initial model comparison.
-
-The application does not provide manual model selection; only the selected best-performing model is used for predictions.
 
 ## Data Preprocessing
 
@@ -261,5 +259,3 @@ The application will open in your default web browser and automatically load the
 This project is licensed under the Apache-2.0 License. See the `LICENSE` file for details.
 
 ---
-
-**Developed as a Machine Learning project focused on telecom customer churn prediction, model comparison, and predictive analytics.**
