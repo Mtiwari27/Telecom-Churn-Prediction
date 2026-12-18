@@ -1,0 +1,9 @@
+{
+    "best_model": "XGBoost",
+    "best_model_file": "xgboost.joblib",
+    "selection_metric": "validation_f1",
+    "random_state": 42,
+    "training_dataset": "data/churn-bigml-80.csv",
+    "final_test_dataset": "data/churn-bigml-20.csv",
+    "note": "Models are refitted on the complete 80% training dataset after hyperparameter selection on an internal validation split."
+}

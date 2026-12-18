@@ -1,0 +1,5 @@
+model,cv_best_f1,validation_accuracy,validation_precision,validation_recall,validation_f1,best_params
+XGBoost,0.8395942180424939,0.9569288389513109,0.9661016949152542,0.7307692307692307,0.8321167883211679,"{""classifier__colsample_bytree"": 0.9, ""classifier__learning_rate"": 0.1, ""classifier__max_depth"": 5, ""classifier__n_estimators"": 150, ""classifier__subsample"": 0.9}"
+Random Forest,0.772346818613489,0.9288389513108615,0.7631578947368421,0.7435897435897436,0.7532467532467533,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 1, ""classifier__n_estimators"": 200}"
+SVM,0.6777375260056858,0.8689138576779026,0.5434782608695652,0.6410256410256411,0.5882352941176471,"{""classifier__C"": 1.0, ""classifier__class_weight"": ""balanced"", ""classifier__kernel"": ""rbf""}"
+Logistic Regression,0.484492260618516,0.7509363295880149,0.3202614379084967,0.6282051282051282,0.42424242424242425,"{""classifier__C"": 0.1, ""classifier__class_weight"": ""balanced""}"
