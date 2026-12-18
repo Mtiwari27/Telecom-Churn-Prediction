@@ -1,7 +1,5 @@
 # Telecom Churn Prediction
 
-An end-to-end Machine Learning project that predicts customer churn in the telecommunications industry using multiple classification algorithms. The project compares four ML models, selects the best-performing model based on validation performance, and deploys the selected model through an interactive Streamlit application.
-
 ## Overview
 
 Customer churn refers to the situation in which customers discontinue their services and switch to another service provider. It is a significant challenge for telecommunications companies, as retaining existing customers is often more cost-effective than acquiring new ones.
